@@ -1,0 +1,4 @@
+{
+    "catboost_weight": 0.75,
+    "tft_weight": 0.25
+}

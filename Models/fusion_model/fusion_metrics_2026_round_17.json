@@ -1,0 +1,13 @@
+{
+  "season": 2026,
+  "round": 17,
+  "drivers": 18,
+  "catboost_weight": 0.75,
+  "tft_weight": 0.25,
+  "catboost_mae": 2.144892518919736,
+  "catboost_rmse": 2.538494504762007,
+  "tft_mae": 4.863651676009823,
+  "tft_rmse": 5.539870586240383,
+  "fusion_mae": 2.3377853842627245,
+  "fusion_rmse": 2.7990378769613686
+}

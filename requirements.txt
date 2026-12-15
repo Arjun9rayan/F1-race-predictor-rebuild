@@ -1,0 +1,7 @@
+torch
+pytorch-lightning>=2.0.0
+pytorch-forecasting>=1.0.0
+pandas
+numpy
+scikit-learn
+tensorboard

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDEs
+.vscode/
+.idea/
+
+
+# Models & Logs
+Models/logs/
+lightning_logs/
+catboost_info/
+
+# Temporary Scripts & Output
+run_training.py
+check_data.py
+# *.log
+Models/test_results_detailed.csv
+Models/prediction_*.csv
+debug_log.txt
+# ML logs & runs
+logs/
+lightning_logs/
+*.ckpt
+*.pkl
